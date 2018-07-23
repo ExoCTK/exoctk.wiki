@@ -8,5 +8,6 @@ Following that, we have a few odder steps, for now:
 1) If you are a member of the project at STScI, you may need to add some paths to your .bashrc profile. Feel free to reach out to the team about that if you are having path issues when installing and running things.  
 2) You may need to uninstall and re-install scipy. 
 3) You will need to run `conda install numba, astroquery`.
+4) Finally, run `pip install lmfit` if you do not have it. 
 
-This is up-to-date as of June 2018. It's very likely we will need to update this as we go and dependencies change. 
+This is up-to-date as of July 2018. It's very likely we will need to update this as we go and dependencies change. 
