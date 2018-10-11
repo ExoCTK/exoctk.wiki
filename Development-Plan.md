@@ -4,9 +4,9 @@ This is a working draft of a project development plan for `ExoCTK`. Moving forwa
 Every two weeks, we'll look at our Issues and assign SMALL and REALISTIC tasks for the biweekly sprint, adding them to the relevant project board.
 
 The following meeting, we'll go around and answer the questions:
-    1. What did you work on since we last met?
-    2. What will you work on until next time?
-    3. Is there anything blocking your work today that you need help with?
+1. What did you work on since we last met?
+2. What will you work on until next time?
+3. Is there anything blocking your work today that you need help with?
 
 If there is any new functionality to present, we can do a code review or demo.
 
