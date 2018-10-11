@@ -1,4 +1,4 @@
-# Setup
+### Setup
 
 (This was stolen almost in its entirety from @bourque. Thanks Matt!)
 
@@ -12,7 +12,7 @@ To ensure the stability of this complex package, we will only make changes to Ex
 
 Now you are ready to roll.
 
-# Make changes to the repo
+### Make changes to the repo
 
 Once your local fork is setup following the instructions above, the workflow to make any changes in the software should be as follows:
 
