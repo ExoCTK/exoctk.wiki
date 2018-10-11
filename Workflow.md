@@ -1,6 +1,6 @@
 ### Setup
 
-(This was stolen almost in its entirety from @bourque. Thanks Matt!)
+(Modified from [`spacetelescope` Style Guide](https://github.com/spacetelescope/style-guides/blob/master/guides/git-workflow.md))
 
 To ensure the stability of this complex package, we will only make changes to ExoCTK via pull requests from our personal forks. To contribute to the `ExoCTK` project, you must first set up your own fork on Github. To do so, complete each of the following tasks **only once**: 
 
