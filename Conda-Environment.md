@@ -44,3 +44,7 @@ conda env create -f environment-<PYTHON_VERSION>.yml
 ``` 
 
 where `<PYTHON_VERSION>` is the version of python you are using (e.g. `environment-3.6.yml`
+
+Missing Dependencies?
+---------------------
+If you find that the `exoctk` `conda` is ever missing a required dependency, please feel free to [submit a GitHub Issue](https://github.com/ExoCTK/exoctk/issues) detailing the problem.
