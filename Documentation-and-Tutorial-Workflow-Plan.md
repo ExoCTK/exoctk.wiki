@@ -17,8 +17,9 @@ Where can you find examples of our various types of documentation?
 
 Your responsibility is to aid in creating and distributing the proper documentation. For the current plan, we ask that you take the lead on **updating the `README.rst` available on github** as well as **develop your own Jupyter notebook** to aid users in running your code. 
 
-** DO YOUR UPDATES ADD A SUB-PACKAGE OR AN APP PAGE TO OUR WEBSITE? 
-YOU MAY NEED TO UPDATE DOCUMENTATION! ** 
+**DO YOUR UPDATES ADD A SUB-PACKAGE OR AN APP PAGE TO OUR WEBSITE?**
+
+**YOU MAY NEED TO UPDATE DOCUMENTATION!** 
 
 Following your updates please contact the current documentation editor and inform them of your updates or new subpackage. From there the ReadtheDocs pages can be appropriately updated to match our current structure. 
 
