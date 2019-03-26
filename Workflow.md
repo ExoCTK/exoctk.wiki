@@ -30,11 +30,13 @@ Once your local fork is setup following the instructions above, the workflow to 
 
 3. On the `ExoCTK` `ExoCTK` [GitHub repository](https://github.com/ExoCTK/ExoCTK), create a pull request - there is a button for that on the previous linked page.  You will want to set the base fork pointing to `ExoCTK:master` and the `head` fork pointing to the branch on your personal fork (i.e. `username:branchname`).  Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`).  Not until the `WIP:` tag is explicitly removed will the pull request be deemed 'mergable'. 
 
-4. Assign the pull request a reviewer, selecting a member of the `ExoCTK` team (preferably @hover2pi or @jfowler).  They will review your pull request and either accept the request and merge, or ask for additional changes.
+4. Be sure to update needed documentation before completing the next step! You can find instructions on what to update [here](https://github.com/ExoCTK/exoctk/wiki/Documentation-and-Tutorial-Workflow-Plan).   
 
-5. Iterate with your reviewer(s) on additional changes if necessary. This will involve addressing any comments on your pull request which can be found on this [webpage](https://github.com/ExoCTK/ExoCTK/pulls). 
+5. Assign the pull request a reviewer, selecting a member of the `ExoCTK` team (preferably @hover2pi or @jfowler).  They will review your pull request and either accept the request and merge, or ask for additional changes.
 
-6. Once the pull request has been accepted and merged, you can delete your local branch with `git branch -d <branchname>`.
+6. Iterate with your reviewer(s) on additional changes if necessary. This will involve addressing any comments on your pull request which can be found on this [webpage](https://github.com/ExoCTK/ExoCTK/pulls). 
+
+7. Once the pull request has been accepted and merged, you can delete your local branch with `git branch -d <branchname>`.
 
 ### Keeping your fork updated
 If you wish to, you can keep a personal fork up-to-date with the `ExoCTK/ExoCTK` fork by fetching and rebasing with the `upstream` remote:
