@@ -1,0 +1,1 @@
+This wiki describes how to create/submit a new release of the ExoCTK package.
