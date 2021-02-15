@@ -1,0 +1,1 @@
+This wiki describes how to use `git` and `GitHub` for making changes to the ExoCTK repository.
