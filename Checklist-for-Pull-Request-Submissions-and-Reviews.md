@@ -1,1 +1,0 @@
-This wiki provides a checklist of things to do before/while submitting a new pull request, and things to do for properly reviewing pull requests.
