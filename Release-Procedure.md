@@ -7,6 +7,7 @@ The ExoCTK team performs a software "release" at the end of each fiscal year qua
 3. Updating the `CHANGES.rst` file
 4. Opening/reviewing/merging pull requests with the release procedure changes
 5. Creating of a new tag/release on GitHub
+6. Push the newly created tag/release to `upstream`
 
 Detailed instructions for performing a release are given below.
 
@@ -29,3 +30,7 @@ Once you've committed the changes from (2), (3), and (4) in your branch, push yo
 ### 5. Create a new tag/release on GitHub
 
 Once the pull request into `master` from (5) has been merged, click on the `releases` button on the main page of the `exoctk` repository, then hit the `Draft a new release` button.  The `Tag version` should be the version number of the release, the `Target` should be `master`, the `Release title` should (also) be the version number of the release, and the `Description` should match that of the changelog entry in (4).  Once all of that information is added, hit the big green `Publish release` button.
+
+### 6. Push the newly created tag/release to `upstream`
+
+Once the new tag/release has been created, make a local copy of the tag with `git checkout tags/<tag> -b <branchname>` (e.g. `git checkout tags/v1.0.0 -b 1.0.0`) and then `git push upstream <branchname>` (e.g. `git push upstream 1.0.0`).  This will ensure that the particular release will be available and easy to access as a branch.
