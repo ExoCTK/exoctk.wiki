@@ -1,0 +1,1 @@
+This wiki describes how to properly assign and prioritize GitHub issues.
