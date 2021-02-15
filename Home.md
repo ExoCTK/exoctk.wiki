@@ -7,6 +7,7 @@ Resources for Developers:
 - [Git Workflow](https://github.com/ExoCTK/exoctk/wiki/Git-Workflow)
 - [Checklist for Contributors and Reviewers of Pull Requests](https://github.com/ExoCTK/exoctk/wiki/Checklist-for-Contributors-and-Reviewers-of-Pull-Requests)
 - [Release Procedure](https://github.com/ExoCTK/exoctk/wiki/Release-Procedure)
+- [Adding Sphinx API Documentation](https://github.com/ExoCTK/exoctk/wiki/Adding-Sphinx-API-documentation)
 
 Other items:
 - [Atmospheric-Retrievals-Roadmap](https://github.com/ExoCTK/exoctk/wiki/Atmospheric-Retrievals-Roadmap)
