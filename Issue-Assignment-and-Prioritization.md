@@ -10,4 +10,5 @@ For new GitHub issues:
 4. Add a 'priority label' and one or more 'category label'(s):
     - The 'priority label' should be either `1: HIGH PRIORITY`, `2: MEDIUM PRIORITY`, or `3. LOW PRIORITY`
     - The 'category label' should be the category or categories that is most appropriate for the issue.  For example, if the issue is for adding a new unit test, apply `Category: Tests`
-5. If appropriate, add a "Project" to the issue that corresponds to a future release.
+5. If applicable, add the `Urgent: User Submission` and/or `Urgent: Bug` label(s)
+5. If applicable, add a "Project" to the issue that corresponds to a future release.
