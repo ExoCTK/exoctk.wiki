@@ -8,6 +8,7 @@ The ExoCTK team performs a software "release" at the end of each fiscal year qua
 4. Opening/reviewing/merging pull requests with the release procedure changes
 5. Creating of a new tag/release on GitHub
 6. Push the newly created tag/release to `upstream`
+7. Upload the newly created tag/release to PyPI
 
 Detailed instructions for performing a release are given below.
 
@@ -34,3 +35,12 @@ Once the pull request into `master` from (5) has been merged, click on the `rele
 ### 6. Push the newly created tag/release to `upstream`
 
 Once the new tag/release has been created, make a local copy of the tag with `git checkout tags/<tag> -b <branchname>` (e.g. `git checkout tags/v1.0.0 -b 1.0.0`) and then `git push upstream <branchname>` (e.g. `git push upstream 1.0.0`).  This will ensure that the particular release will be available and easy to access as a branch.
+
+### 7. Upload the newly created tag/release to PyPI
+
+While still on the branch described in step (6), create a distribution and upload it to the ExoCTK PyPI project (note that you will have to be an owner of the PyPI project to do this):
+
+```
+python setup.py sdist bdist_wheel
+twine upload -u '<pypi_username>' -p '<pypi_password>' --repository-url https://upload.pypi.org/legacy/ --skip-existing dist/*
+```
