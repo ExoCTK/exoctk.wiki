@@ -4,7 +4,7 @@ The ExoCTK team performs a software "release" at the end of each fiscal year qua
 
 1. Creating a new branch for changes related to the version release procedure
 2. Updating the version number in `setup.py`
-3. Updating the `CHANGES.rst` file
+3. Updating the `CHANGELOG.md` file
 4. Ensure that the release works in the ExoCTK web app
 5. Opening/reviewing/merging pull requests with the release changes
 6. Iterate with the Release Control Manager
@@ -22,9 +22,9 @@ Make sure that the local version of the `develop` branch is up-to-date.  A new b
 
 The `version` variable in the `setup()` function in `setup.py` should be updated to the new version number, using the `x.y.z` convention.
 
-### 3. Update the `CHANGES.rst` file
+### 3. Update the `CHANGELOG.md` file
 
-In `CHANGES.rst`, write a concise but detailed description of all of the notable changes that have occurred since the last release. One way to acquire this information is to scroll through the commit history of the project on GitHub, and look for commits in which a pull request was merged.
+In `CHANGELOG.md`, write a concise but detailed description of all of the notable changes that have occurred since the last release. One way to acquire this information is to scroll through the commit history of the project on GitHub, and look for commits in which a pull request was merged.
 
 ### 4. Ensure that the release works in the ExoCTK web app
 
